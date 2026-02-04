@@ -1,0 +1,11 @@
+{
+  "name": "pythonsecondattempt",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
